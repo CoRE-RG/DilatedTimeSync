@@ -1,8 +1,8 @@
 #### WarpDriveRealTimeScheduler - Time-Dilated Scheduler for OMNeT++
 
-
 A custom discrete-event scheduler for \*\*OMNeT++\*\* derived from the \*\*INET Framework\*\* RealTimeScheduler. It introduces \*\*time dilation\*\*, allowing wall-clock execution speed to be scaled dynamically or statically relative to simulation time. 
 
+Besides the scheduler, the repository contains the files required to set up virtual network components that use the scheduler for SIL (Software-in-the-Loop) simulations. The software under test can run, for example, in VirtualBox, where the WarpDrivePercentage feature can be configured to match the scheduler's time dilation. This ensures that the software-in-the-loop application and the simulated network run synchronously in time.
  
 
 #### Overview
